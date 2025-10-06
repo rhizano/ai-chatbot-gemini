@@ -1,0 +1,23 @@
+# Ignore backend node_modules and environment files
+backend/node_modules/
+backend/.env
+backend/*.log
+
+# Ignore frontend build output and dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+frontend/.vscode/*
+!frontend/.vscode/extensions.json
+frontend/*.log
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
